@@ -3,6 +3,10 @@
 ESP32-S3-Touch-AMOLED-1.75C（Waveshare、1.75インチ丸型AMOLED 466×466）で作る「ドラゴンレーダー」と、
 隠した球を探す「リアル宝探し」体験のプロジェクト。
 
+## デモ
+
+ブラウザで遊べます: https://mextexco.github.io/DragonRadar/web-sim/
+
 ## 構成
 
 - `web-sim/index.html` : ブラウザで動くレーダーのシミュレーター（単体HTML、依存なし）
